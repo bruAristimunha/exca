@@ -1,0 +1,4 @@
+submitit INFO (2025-08-01 10:40:21,093) - Starting with JobEnvironment(job_id=4889, hostname=devbox, local_rank=0(1), node=0(1), global_rank=0(1))
+submitit INFO (2025-08-01 10:40:21,093) - Loading pickle: /app/moabb_results/__main__.MoabbBench.process,0/default/logs/jules/4889/4889_submitted.pkl
+submitit INFO (2025-08-01 10:41:03,184) - Job completed successfully
+submitit INFO (2025-08-01 10:41:03,185) - Exiting after successful completion

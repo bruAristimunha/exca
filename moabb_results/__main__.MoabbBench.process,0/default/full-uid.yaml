@@ -1,0 +1,4 @@
+dataset: BNCI2014_001
+infra.version: '0'
+n_subjects: 4
+paradigm: imagery

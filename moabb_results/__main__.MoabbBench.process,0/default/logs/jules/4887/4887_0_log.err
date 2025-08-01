@@ -1,0 +1,267 @@
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/submitit/core/plugins.py:24: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+  0%|          | 0/2 [00:00<?, ?it/s]/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/download.py:56: RuntimeWarning: Setting non-standard config type: "MNE_DATASETS_BNCI_PATH"
+  set_config(key, get_config("MNE_DATA"))
+Downloading data from 'http://bnci-horizon-2020.eu/database/data-sets/001-2014/A01T.mat' to file '/home/jules/mne_data/MNE-bnci-data/database/data-sets/001-2014/A01T.mat'.
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/urllib3/connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lampx.tugraz.at'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+
+  0%|                                              | 0.00/42.8M [00:00<?, ?B/s][A
+  0%|                                     | 8.19k/42.8M [00:00<11:04, 64.4kB/s][A
+  0%|                                      | 32.8k/42.8M [00:00<05:08, 139kB/s][A
+  0%|                                      | 64.5k/42.8M [00:00<03:48, 187kB/s][A
+  0%|▏                                      | 161k/42.8M [00:00<01:44, 407kB/s][A
+  1%|▎                                      | 337k/42.8M [00:00<00:56, 749kB/s][A
+  2%|▌                                     | 696k/42.8M [00:00<00:29, 1.44MB/s][A
+  3%|█▏                                   | 1.41M/42.8M [00:00<00:15, 2.76MB/s][A
+  7%|██▍                                  | 2.84M/42.8M [00:01<00:07, 5.39MB/s][A
+ 12%|████▌                                | 5.28M/42.8M [00:01<00:03, 9.58MB/s][A
+ 17%|██████▏                              | 7.18M/42.8M [00:01<00:03, 11.1MB/s][A
+ 22%|████████                             | 9.37M/42.8M [00:01<00:02, 12.9MB/s][A
+ 27%|█████████▊                           | 11.4M/42.8M [00:01<00:02, 13.7MB/s][A
+ 32%|███████████▋                         | 13.5M/42.8M [00:01<00:02, 14.5MB/s][A
+ 36%|█████████████▍                       | 15.6M/42.8M [00:01<00:01, 14.9MB/s][A
+ 41%|███████████████▎                     | 17.7M/42.8M [00:01<00:01, 15.3MB/s][A
+ 46%|█████████████████                    | 19.8M/42.8M [00:02<00:01, 15.6MB/s][A
+ 51%|██████████████████▉                  | 21.9M/42.8M [00:02<00:01, 15.7MB/s][A
+ 56%|████████████████████▋                | 24.0M/42.8M [00:02<00:01, 15.8MB/s][A
+ 61%|██████████████████████▌              | 26.1M/42.8M [00:02<00:01, 15.9MB/s][A
+ 66%|████████████████████████▎            | 28.2M/42.8M [00:02<00:00, 16.0MB/s][A
+ 71%|██████████████████████████▏          | 30.2M/42.8M [00:02<00:00, 16.0MB/s][A
+ 76%|███████████████████████████▉         | 32.3M/42.8M [00:02<00:00, 16.1MB/s][A
+ 80%|█████████████████████████████▊       | 34.4M/42.8M [00:02<00:00, 16.1MB/s][A
+ 86%|███████████████████████████████▋     | 36.7M/42.8M [00:03<00:00, 16.0MB/s][A
+ 89%|█████████████████████████████████    | 38.3M/42.8M [00:03<00:00, 14.8MB/s][A
+ 93%|██████████████████████████████████▍  | 39.8M/42.8M [00:03<00:00, 12.2MB/s][A
+ 96%|███████████████████████████████████▋ | 41.3M/42.8M [00:03<00:00, 12.8MB/s][A
+100%|████████████████████████████████████▊| 42.6M/42.8M [00:03<00:00, 12.4MB/s][A
+  0%|                                              | 0.00/42.8M [00:00<?, ?B/s][A100%|██████████████████████████████████████| 42.8M/42.8M [00:00<00:00, 155GB/s]
+SHA256 hash of downloaded file: 054f02e70cf9c4ada1517e9b9864f45407939c1062c6793516585c6f511d0325
+Use this value as the 'known_hash' argument of 'pooch.retrieve' to ensure that the file hasn't changed if it is downloaded again in the future.
+Downloading data from 'http://bnci-horizon-2020.eu/database/data-sets/001-2014/A01E.mat' to file '/home/jules/mne_data/MNE-bnci-data/database/data-sets/001-2014/A01E.mat'.
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/urllib3/connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lampx.tugraz.at'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+
+  0%|                                              | 0.00/43.8M [00:00<?, ?B/s][A
+  0%|                                     | 8.19k/43.8M [00:00<11:25, 63.8kB/s][A
+  0%|                                      | 32.8k/43.8M [00:00<05:16, 138kB/s][A
+  0%|                                      | 96.3k/43.8M [00:00<02:26, 299kB/s][A
+  0%|▏                                      | 209k/43.8M [00:00<01:23, 525kB/s][A
+  1%|▎                                      | 344k/43.8M [00:00<01:01, 711kB/s][A
+  2%|▌                                     | 705k/43.8M [00:00<00:30, 1.42MB/s][A
+  3%|█                                    | 1.30M/43.8M [00:00<00:17, 2.47MB/s][A
+  5%|█▋                                   | 2.00M/43.8M [00:01<00:12, 3.39MB/s][A
+  9%|███▏                                 | 3.84M/43.8M [00:01<00:05, 6.76MB/s][A
+ 12%|████▍                                | 5.27M/43.8M [00:01<00:04, 8.08MB/s][A
+ 16%|█████▊                               | 6.86M/43.8M [00:01<00:03, 9.35MB/s][A
+ 19%|███████                              | 8.38M/43.8M [00:01<00:03, 10.1MB/s][A
+ 23%|████████▍                            | 9.94M/43.8M [00:01<00:03, 10.6MB/s][A
+ 26%|█████████▋                           | 11.5M/43.8M [00:01<00:02, 11.0MB/s][A
+ 30%|██████████▉                          | 13.0M/43.8M [00:01<00:02, 11.3MB/s][A
+ 33%|████████████▎                        | 14.6M/43.8M [00:02<00:02, 11.5MB/s][A
+ 37%|█████████████▌                       | 16.1M/43.8M [00:02<00:02, 11.6MB/s][A
+ 40%|██████████████▉                      | 17.6M/43.8M [00:02<00:02, 11.7MB/s][A
+ 44%|████████████████▏                    | 19.2M/43.8M [00:02<00:02, 11.8MB/s][A
+ 47%|█████████████████▌                   | 20.7M/43.8M [00:02<00:01, 11.8MB/s][A
+ 51%|██████████████████▊                  | 22.3M/43.8M [00:02<00:01, 11.8MB/s][A
+ 54%|████████████████████▏                | 23.8M/43.8M [00:02<00:01, 11.9MB/s][A
+ 58%|█████████████████████▍               | 25.4M/43.8M [00:02<00:01, 11.9MB/s][A
+ 62%|██████████████████████▊              | 26.9M/43.8M [00:03<00:01, 11.9MB/s][A
+ 65%|████████████████████████             | 28.5M/43.8M [00:03<00:01, 11.9MB/s][A
+ 69%|█████████████████████████▎           | 30.0M/43.8M [00:03<00:01, 11.9MB/s][A
+ 72%|██████████████████████████▋          | 31.6M/43.8M [00:03<00:01, 11.9MB/s][A
+ 76%|███████████████████████████▉         | 33.1M/43.8M [00:03<00:00, 11.9MB/s][A
+ 79%|█████████████████████████████▎       | 34.6M/43.8M [00:03<00:00, 11.9MB/s][A
+ 83%|██████████████████████████████▌      | 36.2M/43.8M [00:03<00:00, 11.9MB/s][A
+ 86%|███████████████████████████████▉     | 37.7M/43.8M [00:04<00:00, 11.9MB/s][A
+ 90%|█████████████████████████████████▏   | 39.3M/43.8M [00:04<00:00, 11.9MB/s][A
+ 93%|██████████████████████████████████▌  | 40.8M/43.8M [00:04<00:00, 11.9MB/s][A
+ 97%|███████████████████████████████████▊ | 42.4M/43.8M [00:04<00:00, 11.9MB/s][A
+  0%|                                              | 0.00/43.8M [00:00<?, ?B/s][A100%|██████████████████████████████████████| 43.8M/43.8M [00:00<00:00, 197GB/s]
+SHA256 hash of downloaded file: 53d415f39c3d7b0c88b894d7b08d99bcdfe855ede63831d3691af1a45607fb62
+Use this value as the 'known_hash' argument of 'pooch.retrieve' to ensure that the file hasn't changed if it is downloaded again in the future.
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+ 50%|█████     | 1/2 [00:19<00:19, 19.54s/it]Downloading data from 'http://bnci-horizon-2020.eu/database/data-sets/001-2014/A02T.mat' to file '/home/jules/mne_data/MNE-bnci-data/database/data-sets/001-2014/A02T.mat'.
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/urllib3/connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lampx.tugraz.at'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+
+  0%|                                              | 0.00/43.1M [00:00<?, ?B/s][A
+  0%|                                     | 8.19k/43.1M [00:00<11:17, 63.5kB/s][A
+  0%|                                      | 32.8k/43.1M [00:00<05:12, 138kB/s][A
+  0%|                                      | 64.5k/43.1M [00:00<03:50, 186kB/s][A
+  0%|▏                                      | 161k/43.1M [00:00<01:45, 405kB/s][A
+  1%|▏                                      | 272k/43.1M [00:00<01:15, 569kB/s][A
+  1%|▍                                      | 417k/43.1M [00:00<00:56, 754kB/s][A
+  2%|▋                                     | 816k/43.1M [00:00<00:27, 1.51MB/s][A
+  4%|█▍                                   | 1.62M/43.1M [00:01<00:13, 3.01MB/s][A
+  8%|██▊                                  | 3.23M/43.1M [00:01<00:06, 5.94MB/s][A
+ 11%|████                                 | 4.75M/43.1M [00:01<00:04, 7.71MB/s][A
+ 15%|█████▍                               | 6.30M/43.1M [00:01<00:04, 9.00MB/s][A
+ 18%|██████▋                              | 7.85M/43.1M [00:01<00:03, 9.87MB/s][A
+ 22%|████████                             | 9.40M/43.1M [00:01<00:03, 10.5MB/s][A
+ 25%|█████████▍                           | 11.0M/43.1M [00:01<00:02, 10.9MB/s][A
+ 29%|██████████▋                          | 12.5M/43.1M [00:01<00:02, 11.2MB/s][A
+ 33%|████████████                         | 14.0M/43.1M [00:02<00:02, 11.4MB/s][A
+ 36%|█████████████▍                       | 15.6M/43.1M [00:02<00:02, 11.5MB/s][A
+ 40%|██████████████▋                      | 17.1M/43.1M [00:02<00:02, 11.6MB/s][A
+ 43%|████████████████                     | 18.7M/43.1M [00:02<00:02, 11.7MB/s][A
+ 47%|█████████████████▍                   | 20.2M/43.1M [00:02<00:01, 11.8MB/s][A
+ 51%|██████████████████▋                  | 21.8M/43.1M [00:02<00:01, 11.8MB/s][A
+ 54%|████████████████████                 | 23.3M/43.1M [00:02<00:01, 11.9MB/s][A
+ 58%|█████████████████████▎               | 24.9M/43.1M [00:02<00:01, 11.9MB/s][A
+ 61%|██████████████████████▋              | 26.4M/43.1M [00:03<00:01, 11.9MB/s][A
+ 65%|████████████████████████             | 28.0M/43.1M [00:03<00:01, 11.9MB/s][A
+ 69%|█████████████████████████▎           | 29.5M/43.1M [00:03<00:01, 11.9MB/s][A
+ 72%|██████████████████████████▋          | 31.1M/43.1M [00:03<00:01, 11.9MB/s][A
+ 76%|████████████████████████████         | 32.6M/43.1M [00:03<00:00, 11.9MB/s][A
+ 79%|█████████████████████████████▎       | 34.2M/43.1M [00:03<00:00, 11.9MB/s][A
+ 83%|██████████████████████████████▋      | 35.7M/43.1M [00:03<00:00, 11.9MB/s][A
+ 86%|███████████████████████████████▉     | 37.2M/43.1M [00:04<00:00, 11.9MB/s][A
+ 90%|█████████████████████████████████▎   | 38.8M/43.1M [00:04<00:00, 11.9MB/s][A
+ 94%|██████████████████████████████████▋  | 40.4M/43.1M [00:04<00:00, 11.9MB/s][A
+ 97%|███████████████████████████████████▉ | 41.9M/43.1M [00:04<00:00, 11.9MB/s][A
+  0%|                                              | 0.00/43.1M [00:00<?, ?B/s][A100%|██████████████████████████████████████| 43.1M/43.1M [00:00<00:00, 182GB/s]
+SHA256 hash of downloaded file: 5ddd5cb520b1692c3ba1363f48d98f58f0e46f3699ee50d749947950fc39db27
+Use this value as the 'known_hash' argument of 'pooch.retrieve' to ensure that the file hasn't changed if it is downloaded again in the future.
+Downloading data from 'http://bnci-horizon-2020.eu/database/data-sets/001-2014/A02E.mat' to file '/home/jules/mne_data/MNE-bnci-data/database/data-sets/001-2014/A02E.mat'.
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/urllib3/connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'lampx.tugraz.at'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+
+  0%|                                              | 0.00/44.2M [00:00<?, ?B/s][A
+  0%|                                     | 8.19k/44.2M [00:00<11:33, 63.7kB/s][A
+  0%|                                      | 32.8k/44.2M [00:00<05:20, 138kB/s][A
+  0%|                                      | 96.3k/44.2M [00:00<02:27, 299kB/s][A
+  0%|▏                                      | 209k/44.2M [00:00<01:24, 524kB/s][A
+  1%|▎                                      | 392k/44.2M [00:00<00:52, 842kB/s][A
+  2%|▋                                     | 808k/44.2M [00:00<00:26, 1.64MB/s][A
+  3%|█▏                                   | 1.44M/44.2M [00:00<00:15, 2.68MB/s][A
+  6%|██▎                                  | 2.78M/44.2M [00:01<00:08, 5.09MB/s][A
+  9%|███▍                                 | 4.07M/44.2M [00:01<00:05, 7.09MB/s][A
+ 12%|████▎                                | 5.21M/44.2M [00:01<00:04, 8.26MB/s][A
+ 15%|█████▍                               | 6.49M/44.2M [00:01<00:03, 9.52MB/s][A
+ 17%|██████▍                              | 7.64M/44.2M [00:01<00:03, 10.1MB/s][A
+ 20%|███████▌                             | 9.03M/44.2M [00:01<00:03, 10.6MB/s][A
+ 24%|████████▊                            | 10.6M/44.2M [00:01<00:03, 11.0MB/s][A
+ 27%|█████████▉                           | 11.9M/44.2M [00:01<00:02, 11.6MB/s][A
+ 30%|███████████                          | 13.2M/44.2M [00:01<00:02, 11.9MB/s][A
+ 32%|████████████                         | 14.4M/44.2M [00:02<00:02, 11.6MB/s][A
+ 35%|█████████████                        | 15.5M/44.2M [00:02<00:02, 11.2MB/s][A
+ 38%|██████████████                       | 16.8M/44.2M [00:02<00:02, 11.5MB/s][A
+ 41%|███████████████▎                     | 18.3M/44.2M [00:02<00:02, 11.7MB/s][A
+ 45%|████████████████▌                    | 19.9M/44.2M [00:02<00:01, 12.7MB/s][A
+ 48%|█████████████████▋                   | 21.1M/44.2M [00:02<00:01, 12.1MB/s][A
+ 51%|██████████████████▋                  | 22.4M/44.2M [00:02<00:01, 11.7MB/s][A
+ 53%|███████████████████▋                 | 23.5M/44.2M [00:02<00:01, 11.4MB/s][A
+ 56%|████████████████████▋                | 24.7M/44.2M [00:02<00:01, 11.1MB/s][A
+ 59%|█████████████████████▊               | 26.0M/44.2M [00:03<00:01, 11.3MB/s][A
+ 62%|██████████████████████▉              | 27.4M/44.2M [00:03<00:01, 12.0MB/s][A
+ 65%|███████████████████████▉             | 28.7M/44.2M [00:03<00:01, 11.4MB/s][A
+ 68%|████████████████████████▉            | 29.9M/44.2M [00:03<00:01, 11.5MB/s][A
+ 70%|█████████████████████████▉           | 31.0M/44.2M [00:03<00:01, 11.4MB/s][A
+ 73%|██████████████████████████▉          | 32.2M/44.2M [00:03<00:01, 11.4MB/s][A
+ 76%|████████████████████████████▎        | 33.8M/44.2M [00:03<00:00, 11.5MB/s][A
+ 80%|█████████████████████████████▌       | 35.3M/44.2M [00:03<00:00, 11.6MB/s][A
+ 83%|██████████████████████████████▊      | 36.9M/44.2M [00:03<00:00, 11.7MB/s][A
+ 87%|████████████████████████████████▏    | 38.4M/44.2M [00:04<00:00, 11.8MB/s][A
+ 90%|█████████████████████████████████▍   | 40.0M/44.2M [00:04<00:00, 11.8MB/s][A
+ 94%|██████████████████████████████████▊  | 41.5M/44.2M [00:04<00:00, 11.8MB/s][A
+ 97%|████████████████████████████████████ | 43.1M/44.2M [00:04<00:00, 11.9MB/s][A
+  0%|                                              | 0.00/44.2M [00:00<?, ?B/s][A100%|██████████████████████████████████████| 44.2M/44.2M [00:00<00:00, 128GB/s]
+SHA256 hash of downloaded file: d63c454005d3a9b41d8440629482e855afc823339bdd0b5721842a7ee9cc7b12
+Use this value as the 'known_hash' argument of 'pooch.retrieve' to ensure that the file hasn't changed if it is downloaded again in the future.
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+/home/jules/.pyenv/versions/3.12.11/lib/python3.12/site-packages/moabb/datasets/preprocessing.py:278: UserWarning: warnEpochs <Epochs | 24 events (all good), 2 – 6 s (baseline off), ~4.1 MiB, data loaded,
+ 'left_hand': 12
+ 'right_hand': 12>
+  warn(f"warnEpochs {epochs}")
+100%|██████████| 2/2 [00:40<00:00, 20.09s/it]100%|██████████| 2/2 [00:40<00:00, 20.01s/it]

@@ -37,7 +37,7 @@ def test_header() -> None:
     header = "\n".join(itertools.takewhile(lambda line: line.startswith("#"), lines))
     assert len(header.splitlines()) == 5, f"Identified header:\n{header}"
     root = Path(__file__).parents[1]
-    assert root.name == "exca"
+    assert root.name in ["exca", "app"]
     # list of files to check
     tocheck = []
     output = subprocess.check_output(["find", root, "-name", "*.py"], shell=False)

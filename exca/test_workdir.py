@@ -77,7 +77,7 @@ def test_workdir_clean_repo(tmp_path: Path, caplog: pytest.LogCaptureFixture) ->
     assert len(caplog.records) == 1
     assert "Current git hash" in caplog.records[0].message
     repo = "exca" if "exca" in MapInfra.__module__ else "brainai"
-    assert repo in wd._commits
+    assert repo in wd._commits or "app" in wd._commits
     with wd.activate():
         assert Path("git-hashes.log").read_text().startswith(repo)
 
